@@ -1,0 +1,42 @@
+{
+  "profileImage": "profile.JPG",
+  "name": {
+    "ja": "廣江 友哉",
+    "en": "Tomoya Hiroe"
+  },
+  "title": "Dynamic Macroeconomics / Statistics",
+  "affiliations": [
+    { "type": "Education", "name": "横浜国立大学経済学専攻修士２年" },
+    { "type": "Internship", "name": "株式会社TAMKO" }
+  ],
+  "bio": "",
+  "location": "Yokohama, Kanagawa, Japan",
+  "email": "hiroe-tomoya-yp@ynu.jp",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/tomoyahiroe",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/tomoya-hiroe-49a060310/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Wantedly",
+      "url": "https://www.wantedly.com/id/tomoya_hiroe",
+      "icon": "wantedly"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/tmnv_0.1.0",
+      "icon": "instagram"
+    },
+    {
+      "label": "Website",
+      "url": "https://tomoyahiroe.net",
+      "icon": "website"
+    }
+  ]
+}
